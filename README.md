@@ -83,7 +83,8 @@ Full list of parameters are explained as follows
 
 **CEO** conducts the following steps sequentially to induce event ontology.
 
-![Alt text](./imgs/framework.png)
+<img width="1396" height="346" alt="image" src="https://github.com/user-attachments/assets/e0af8637-cab3-405c-9c86-77a6a60996e3" />
+
 #### Step I: Event Extraction
 Extract events and relevant information with BERT-based models trained on NomBank and OntoNotes (output saved in `$res_folder/event_extraction`).
 
